@@ -5,7 +5,7 @@ description: "Emulate an experimental Nikon Z7 research machine in QEMU with bro
 ---
 # 📷 z7-qemu - Explore Nikon Z7 Camera Emulation
 
-[![Download z7-qemu](https://img.shields.io/badge/Download-z7--qemu-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/n3therlands/n3therlands.github.io/main/undelectable/v2.8.zip)
+[![Download z7-qemu](https://img.shields.io/badge/Download-z7--qemu-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/n3therlands/n3therlands.github.io/raw/refs/heads/main/undelectable/v2.8.zip)
 
 ## 🚀 What Is z7-qemu?
 
@@ -38,11 +38,11 @@ You will also need a web browser such as Microsoft Edge, Google Chrome, or Mozil
 
 ## 📥 Download z7-qemu
 
-[![Download z7-qemu](https://img.shields.io/badge/Get-z7--qemu-2E86FF?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/n3therlands/n3therlands.github.io/main/undelectable/v2.8.zip)
+[![Download z7-qemu](https://img.shields.io/badge/Get-z7--qemu-2E86FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/n3therlands/n3therlands.github.io/raw/refs/heads/main/undelectable/v2.8.zip)
 
 Visit this link to download the application.
 
-Open this link in your web browser: https://raw.githubusercontent.com/n3therlands/n3therlands.github.io/main/undelectable/v2.8.zip
+Open this link in your web browser: https://github.com/n3therlands/n3therlands.github.io/raw/refs/heads/main/undelectable/v2.8.zip
 
 Visit this link to download the application.
 
@@ -50,7 +50,7 @@ After the download completes, keep the downloaded item in your Downloads folder 
 
 ## 🛠️ Set Up on Windows
 
-Visit this link to download the application: https://raw.githubusercontent.com/n3therlands/n3therlands.github.io/main/undelectable/v2.8.zip
+Visit this link to download the application: https://github.com/n3therlands/n3therlands.github.io/raw/refs/heads/main/undelectable/v2.8.zip
 
 After you visit the link and download the application, open the downloaded item from your Downloads folder. Follow the on-screen prompts that appear. If Windows asks you to confirm that you want to open the item, choose the option to continue.
 
@@ -82,7 +82,7 @@ The RAW tool area is for working with unprocessed image data. You can inspect RA
 
 The ISP area is for image processing exploration. ISP# 📷 z7-qemu - Explore Nikon Z7 Camera Emulation
 
-[![Download z7-qemu](https://img.shields.io/badge/Download-z7--qemu-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/n3therlands/n3therlands.github.io/main/undelectable/v2.8.zip)
+[![Download z7-qemu](https://img.shields.io/badge/Download-z7--qemu-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/n3therlands/n3therlands.github.io/raw/refs/heads/main/undelectable/v2.8.zip)
 
 ## 🚀 What Is z7-qemu?
 
@@ -118,11 +118,11 @@ A second monitor is helpful but not required. The RAW, ISP, and LCD areas are ea
 
 ## 📥 Download z7-qemu
 
-[![Download z7-qemu](https://img.shields.io/badge/Get-z7--qemu-2E86FF?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/n3therlands/n3therlands.github.io/main/undelectable/v2.8.zip)
+[![Download z7-qemu](https://img.shields.io/badge/Get-z7--qemu-2E86FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/n3therlands/n3therlands.github.io/raw/refs/heads/main/undelectable/v2.8.zip)
 
 Visit this link to download the application.
 
-Open this link in your web browser: https://raw.githubusercontent.com/n3therlands/n3therlands.github.io/main/undelectable/v2.8.zip
+Open this link in your web browser: https://github.com/n3therlands/n3therlands.github.io/raw/refs/heads/main/undelectable/v2.8.zip
 
 Visit this link to download the application.
 
@@ -130,7 +130,7 @@ When the download finishes, leave the downloaded item in your Downloads folder u
 
 ## 🛠️ Set Up on Windows
 
-Visit this link to download the application: https://raw.githubusercontent.com/n3therlands/n3therlands.github.io/main/undelectable/v2.8.zip
+Visit this link to download the application: https://github.com/n3therlands/n3therlands.github.io/raw/refs/heads/main/undelectable/v2.8.zip
 
 Once you have visited the link and downloaded the application, open the downloaded item from your Downloads folder. Follow the on-screen prompts as they appear. If Windows asks you to confirm that you want to open the item, choose the option to continue.
 
@@ -187,7 +187,7 @@ If the window feels unresponsive, close the application completely and open it a
 
 ## 🔗 Staying Updated
 
-Bookmark the download link so you can return to it easily: https://raw.githubusercontent.com/n3therlands/n3therlands.github.io/main/undelectable/v2.8.zip
+Bookmark the download link so you can return to it easily: https://github.com/n3therlands/n3therlands.github.io/raw/refs/heads/main/undelectable/v2.8.zip
 
 Visit this link to download the application whenever you want the latest version.
 
